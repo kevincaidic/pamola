@@ -1,0 +1,38 @@
+﻿name: paloma
+description: PAMOLA botanical learning mobile application.
+publish_to: none
+version: 1.0.0+2
+environment:
+  sdk: ^3.10.0
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: 0.11.3
+  image_picker: 1.2.1
+  flutter_tts: ^4.2.3
+  model_viewer_plus: ^1.10.0
+  permission_handler: ^12.0.1
+  shared_preferences: 2.5.3
+  path_provider: 2.1.5
+  url_launcher: ^6.3.2
+  http: 1.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/pamola-logo.png
+    - assets/plants/
+    - assets/models/
+  fonts:
+    - family: PalomaSans
+      fonts:
+        - asset: assets/fonts/roboto-regular.ttf
+        - asset: assets/fonts/roboto-medium.ttf
+          weight: 500
+        - asset: assets/fonts/roboto-bold.ttf
+          weight: 700
+        - asset: assets/fonts/roboto-italic.ttf
+          style: italic

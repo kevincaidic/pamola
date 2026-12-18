@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.Paloma" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#427A5B</item>
+        <item name="colorPrimaryVariant">#183D32</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#427A5B</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F8F2</item>
+        <item name="android:navigationBarColor">#F7F8F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F7F8F2</item>
+    </style>
+</resources>

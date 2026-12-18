@@ -1,0 +1,166 @@
+{
+  "auditDate": "2026-10-21",
+  "sourceRoot": "C:/Users/kevin/3D Simulation/capstone-main",
+  "scope": "Isolated helper checks and Vue compilation; no browser mission playthrough or educational evaluation",
+  "scores": [
+    {
+      "label": "4 steps; 140 seconds; 4/4 waypoint steps",
+      "score": 82,
+      "passed": true
+    },
+    {
+      "label": "4 steps; 600 seconds; 0/4 waypoint steps",
+      "score": 80,
+      "passed": true
+    },
+    {
+      "label": "4 steps; 70 seconds; 4/4 waypoint steps",
+      "score": 89,
+      "passed": true
+    }
+  ],
+  "validation": {
+    "interactionStepWithoutInteraction": false,
+    "interactionStepWithInteraction": true,
+    "plainWaypointStep": true
+  },
+  "persistence": {
+    "recordCountAfterTwoAttempts": 1,
+    "latestScore": 89
+  },
+  "compilation": {
+    "parseErrors": [],
+    "templateErrors": [],
+    "scriptCompiled": true
+  },
+  "inventory": {
+    "fileCountExcludingDependencies": 173,
+    "lfsPointerCount": 62,
+    "lfsPointers": [
+      "17-marlow66/Marlow66/HullTexture.png",
+      "HelmQuest Chapt 1&2.pdf",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_aft_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_aft_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_aft_metal_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_aft_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_aft_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_aft_rough_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_deck_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_deck_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_deck_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_deck_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_deck_rough_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_details_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_details_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_details_metal_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_details_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_details_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_details_rough_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_hull_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_hull_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_hull_metal_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_hull_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_hull_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_hull_rough_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_interior_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_interior_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_interior_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_interior_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_interior_rough_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_rigging_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_rigging_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_rigging_metal_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_rigging_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_rigging_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_rigging_rough_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_alpha_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_arm_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_diff_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_metal_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_nor_dx_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_nor_gl_1k.png",
+      "helpers/boat_realistic/ship_pinnace/ship_pinnace_sails_rough_1k.png",
+      "image copy 3.png",
+      "image-cfe65231-382b-41d5-9e0a-b1655cca9995.png",
+      "image.png",
+      "media__fish_tamban.png",
+      "public/davao-heightmap.png",
+      "public/fish/media__1780855188739.png",
+      "public/fish/media__1780855345057.png",
+      "public/fish/media__1780856039394.png",
+      "public/fish/media__1780856073471.png",
+      "public/fish/media__1780857274769.png",
+      "public/fish/media__1780857274776.png",
+      "public/fish/media__fish_dilis.png",
+      "public/fish/media__fish_galunggong.png",
+      "public/fish/media__fish_matangbaka.png",
+      "public/fish/media__fish_tamban.png",
+      "public/gear-images/crab-pot.png",
+      "public/gear-images/gillnet.png",
+      "public/gear-images/longline.png",
+      "public/seafarer_logo.png"
+    ]
+  },
+  "sources": [
+    {
+      "path": "package.json",
+      "sha256": "f4f29dcdf9b8b015712f9f90118a730802e5a6af227dfc6fc1cbe717e630c94a"
+    },
+    {
+      "path": "main.js",
+      "sha256": "0bc22e2d25e8a19c1d63c15ee0bb2bf7780c2990a75f9c4e4e2095d7eb52efd0"
+    },
+    {
+      "path": "App.vue",
+      "sha256": "24c4a634b568f26a5cfcaefabce1a1033d21ccdffde65b3b7bf6fd0fde468825"
+    },
+    {
+      "path": "helpers/missionScoring.js",
+      "sha256": "b0b15dcccbad6fd65809ca716ab751055f1cdd7e82b97eb4dedfd919e117e0fa"
+    },
+    {
+      "path": "helpers/trainingValidation.js",
+      "sha256": "b8d50c5ffbdbcf89d4ade3d8dd06e68a389c6f57e911d947d661431a187e4ca2"
+    },
+    {
+      "path": "helpers/progressStore.js",
+      "sha256": "bab4098b19b24b078cf7845d79b0afce7b10ceef5e512ccdd80e29f51f9b9168"
+    },
+    {
+      "path": "helpers/courseSettings.js",
+      "sha256": "9fa319134cd066661b11ccf6ce34e6403c426dde7bace9f135efc5da19f047fd"
+    },
+    {
+      "path": "helpers/missionWaypoints.js",
+      "sha256": "82c7d78bb4915fa94289939cf012d24b469868f3a7ecc5fa0658be065e6421f4"
+    },
+    {
+      "path": "helpers/harborDocks.js",
+      "sha256": "fef16c96a6c4409ac70e1071a6e30b4e10c7217d96c33d626bb1106b25fecf5a"
+    },
+    {
+      "path": "helpers/navigationTraining.js",
+      "sha256": "d94aa4e9e3e902ed71003763e84d73d50e051fffe1b27e47f0e97e7a1c25cbcb"
+    },
+    {
+      "path": "helpers/studentMotivation.js",
+      "sha256": "d1e0fc6191387217fb3d3af01174b7ec48e6d4292e3b255f8e5e5b5f4fc8b2f3"
+    },
+    {
+      "path": "docs/helmquest-gantt-chart.md",
+      "sha256": "e5a49e8424f72e74b47ba008a7440f595c920491463026ecbb26cfd36e09bdb5"
+    },
+    {
+      "path": "docs/gantt.md",
+      "sha256": "cfba5dbf8c0f37ee668e01decbd31deff486b65b6f03ef2c3a05ad83de5a32f0"
+    },
+    {
+      "path": "docs/database-management-system.md",
+      "sha256": "c397b3d8d5a2e7d45a2c019e55131137e383eb5196d8afe5335a022a3da0e1a8"
+    },
+    {
+      "path": "docs/system-planning.md",
+      "sha256": "29b2073a6b9173a3a20a5ed3e0b379ec7631d110da0fed5ccfdd96d779bd08b9"
+    }
+  ]
+}
